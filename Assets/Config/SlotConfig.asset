@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54abe83862efd2428e04fe6069e1c31, type: 3}
+  m_Name: SlotConfig
+  m_EditorClassIdentifier: Assembly-CSharp::SlotGame.Data.SlotConfig
+  reelCount: 3
+  bet: 10
+  startCredits: 1000
+  symbols:
+  - {fileID: 11400000, guid: da78c1b0e0009734785d0754d5a0cc5f, type: 2}
+  - {fileID: 11400000, guid: e5fe1c975ad01914fbd406f802bfae62, type: 2}
+  - {fileID: 11400000, guid: 49c1ddbfd358dfc44b965c9bec096fc2, type: 2}
+  - {fileID: 11400000, guid: 9bcb6cc335dce094793fe881fa611259, type: 2}
+  - {fileID: 11400000, guid: 94917beb67a6913439828b9986f9701f, type: 2}
+  payTable: {fileID: 11400000, guid: 43bc0ca64e3a6d54c923e0c4ff7f1510, type: 2}
+  spinDuration: 1.2
+  reelStagger: 0.35
+  spinSpeed: 2500
+  windUpTime: 0.12
+  windUpDistance: 15
+  settleTime: 0.15
+  overshoot: 12
+  bigWinMultiplier: 25
+  jackpotMultiplier: 100
+  forcedSeed: 0
